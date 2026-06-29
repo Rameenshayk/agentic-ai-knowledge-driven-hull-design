@@ -1,0 +1,5 @@
+label,policy,memory_enabled,oracle_calls,best_deadrise,best_resistance,stopping_reason,selected_sequence
+weighted-cold,weighted,False,7,4.0,7497.8,"local-confidence stopping: best at 4.0° is bracketed, no improvement for 2 consecutive evaluations, no T3-supported unevaluated candidates remain","[2.0, 16.0, 10.0, 0.0, 4.0, 6.0, 8.0]"
+weighted-memory,weighted,True,7,4.0,7497.8,"local-confidence stopping: best at 4.0° is bracketed, no improvement for 2 consecutive evaluations, no T3-supported unevaluated candidates remain","[2.0, 6.0, 14.0, 0.0, 4.0, 8.0, 10.0]"
+real-llm-cold,real-llm,False,4,4.0,7497.8,"local-confidence stopping: best at 4.0° is bracketed, no improvement for 2 consecutive evaluations, no T3-supported unevaluated candidates remain","[2.0, 4.0, 6.0, 8.0]"
+real-llm-memory,real-llm,True,4,4.0,7497.8,"local-confidence stopping: best at 4.0° is bracketed, no improvement for 2 consecutive evaluations, no T3-supported unevaluated candidates remain","[2.0, 4.0, 6.0, 8.0]"

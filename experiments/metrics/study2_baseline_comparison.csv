@@ -1,0 +1,5 @@
+method,label,oracle_calls,calls_to_best,best_deadrise,best_resistance,best_trim_deg,best_heave_m,stopping_reason,fallback,selected_sequence
+exhaustive,Reference exhaustive sweep,10,3,4.0,7497.8,-2.309,0.309,all candidates evaluated (exhaustive sweep),False,"[0.0, 2.0, 4.0, 6.0, 8.0, 10.0, 12.0, 14.0, 16.0, 18.0]"
+pure-bo,Pure BO,7,5,4.0,7497.8,-2.309,0.309,"local-confidence stopping: best at 4.0° is bracketed, no improvement for 2 consecutive evaluations, no T3-supported unevaluated candidates remain",False,"[2.0, 16.0, 10.0, 0.0, 4.0, 6.0, 8.0]"
+weighted,Weighted policy,5,3,4.0,7497.8,-2.309,0.309,"local-confidence stopping: best at 4.0° is bracketed, no improvement for 2 consecutive evaluations, no T3-supported unevaluated candidates remain",False,"[2.0, 6.0, 4.0, 0.0, 8.0]"
+real-llm,Real-LLM agent,5,3,4.0,7497.8,-2.309,0.309,"local-confidence stopping: best at 4.0° is bracketed, no improvement for 2 consecutive evaluations, no T3-supported unevaluated candidates remain",True,"[2.0, 6.0, 4.0, 0.0, 8.0]"

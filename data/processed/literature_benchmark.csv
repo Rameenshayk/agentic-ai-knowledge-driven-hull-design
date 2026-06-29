@@ -1,0 +1,3 @@
+case_id,source,deadrise_deg,speed_kn,resistance_N,trim_deg,heave_m
+JANGAM_22KN,Jangam2024,20.0,22.0,64800.0,6.26,
+JANGAM_25KN,Jangam2024,20.0,25.0,68400.0,6.65,

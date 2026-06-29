@@ -1,0 +1,569 @@
+{
+  "prior_setting": "no_prior",
+  "prior_label": "No prior (T1 disabled)",
+  "prior_speeds": null,
+  "method": "pure-bo",
+  "method_label": "Pure BO (T3 only)",
+  "enabled_tools": {
+    "use_t1": false,
+    "use_t2": null,
+    "use_t3": null,
+    "use_t5": null
+  },
+  "seed": 4,
+  "status": "early_stop",
+  "total_steps": 10,
+  "oracle_calls": 10,
+  "best_deadrise": 4.0,
+  "best_resistance": 7497.8,
+  "stopping_reason": "local-confidence stopping: best at 4.0\u00b0 is bracketed, no improvement for 2 consecutive evaluations, no T3-supported unevaluated candidates remain",
+  "selected_sequence": [
+    10.0,
+    16.0,
+    14.0,
+    6.0,
+    0.0,
+    8.0,
+    12.0,
+    4.0,
+    18.0,
+    2.0
+  ],
+  "convergence_trace": [
+    {
+      "oracle_call": 1,
+      "deadrise_deg": 10.0,
+      "resistance": 8458.4,
+      "best_so_far": 8458.4
+    },
+    {
+      "oracle_call": 2,
+      "deadrise_deg": 16.0,
+      "resistance": 9369.9,
+      "best_so_far": 8458.4
+    },
+    {
+      "oracle_call": 3,
+      "deadrise_deg": 14.0,
+      "resistance": 9040.6,
+      "best_so_far": 8458.4
+    },
+    {
+      "oracle_call": 4,
+      "deadrise_deg": 6.0,
+      "resistance": 7760.5,
+      "best_so_far": 7760.5
+    },
+    {
+      "oracle_call": 5,
+      "deadrise_deg": 0.0,
+      "resistance": 14692.5,
+      "best_so_far": 7760.5
+    },
+    {
+      "oracle_call": 6,
+      "deadrise_deg": 8.0,
+      "resistance": 8123.5,
+      "best_so_far": 7760.5
+    },
+    {
+      "oracle_call": 7,
+      "deadrise_deg": 12.0,
+      "resistance": 8834.1,
+      "best_so_far": 7760.5
+    },
+    {
+      "oracle_call": 8,
+      "deadrise_deg": 4.0,
+      "resistance": 7497.8,
+      "best_so_far": 7497.8
+    },
+    {
+      "oracle_call": 9,
+      "deadrise_deg": 18.0,
+      "resistance": 9473.2,
+      "best_so_far": 7497.8
+    },
+    {
+      "oracle_call": 10,
+      "deadrise_deg": 2.0,
+      "resistance": 7580.0,
+      "best_so_far": 7497.8
+    }
+  ],
+  "steps": [
+    {
+      "index": 0,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 10.0,
+        "speed_kn": 30.0
+      },
+      "reason": "Pure BO: T3 suggests 10.0\u00b0 (space-filling design point 1/3 (random interior coverage, seed=4))",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t3_bo_assistant",
+        "suggestion": {
+          "deadrise_deg": 10.0,
+          "reason": "space-filling design point 1/3 (random interior coverage, seed=4)"
+        },
+        "predictions": [
+          {
+            "deadrise_deg": 0.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 2.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 4.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 6.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 8.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 10.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 12.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 14.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 16.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 18.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          }
+        ],
+        "gp_fitted": false,
+        "n_training_points": 0,
+        "warnings": []
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 1,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 16.0,
+        "speed_kn": 30.0
+      },
+      "reason": "Pure BO: T3 suggests 16.0\u00b0 (space-filling design point 2/3 (random interior coverage, seed=4))",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-092",
+        "source": "ORCA3D",
+        "deadrise_deg": 10.0,
+        "speed_kn": 30.0,
+        "resistance_N": 8458.4,
+        "trim_deg": -2.433,
+        "heave_m": 0.313,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 2,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 14.0,
+        "speed_kn": 30.0
+      },
+      "reason": "Pure BO: T3 suggests 14.0\u00b0 (space-filling design point 3/3 (random interior coverage, seed=4))",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t3_bo_assistant",
+        "suggestion": {
+          "deadrise_deg": 16.0,
+          "reason": "space-filling design point 2/3 (random interior coverage, seed=4)"
+        },
+        "predictions": [
+          {
+            "deadrise_deg": 0.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 2.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 4.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 6.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 8.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 12.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 14.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 16.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 18.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          }
+        ],
+        "gp_fitted": false,
+        "n_training_points": 1,
+        "warnings": []
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 3,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 6.0,
+        "speed_kn": 30.0
+      },
+      "reason": "Pure BO: T3 suggests 6.0\u00b0 (lowest acquisition score (UCB minimisation))",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-015",
+        "source": "ORCA3D",
+        "deadrise_deg": 16.0,
+        "speed_kn": 30.0,
+        "resistance_N": 9369.9,
+        "trim_deg": -2.473,
+        "heave_m": 0.32,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 4,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 0.0,
+        "speed_kn": 30.0
+      },
+      "reason": "Pure BO: T3 suggests 0.0\u00b0 (lowest acquisition score (UCB minimisation))",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t3_bo_assistant",
+        "suggestion": {
+          "deadrise_deg": 14.0,
+          "reason": "space-filling design point 3/3 (random interior coverage, seed=4)"
+        },
+        "predictions": [
+          {
+            "deadrise_deg": 0.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 2.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 4.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 6.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 8.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 12.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 14.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          },
+          {
+            "deadrise_deg": 18.0,
+            "predicted_resistance_N": null,
+            "uncertainty_N": null,
+            "acquisition_score": null
+          }
+        ],
+        "gp_fitted": false,
+        "n_training_points": 2,
+        "warnings": []
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 5,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 8.0,
+        "speed_kn": 30.0
+      },
+      "reason": "Pure BO: T3 suggests 8.0\u00b0 (lowest acquisition score (UCB minimisation))",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-008",
+        "source": "ORCA3D",
+        "deadrise_deg": 14.0,
+        "speed_kn": 30.0,
+        "resistance_N": 9040.6,
+        "trim_deg": -2.421,
+        "heave_m": 0.315,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 6,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 12.0,
+        "speed_kn": 30.0
+      },
+      "reason": "Pure BO: T3 suggests 12.0\u00b0 (lowest acquisition score (UCB minimisation))",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t3_bo_assistant",
+        "suggestion": {
+          "deadrise_deg": 6.0,
+          "reason": "lowest acquisition score (UCB minimisation)"
+        },
+        "predictions": [
+          {
+            "deadrise_deg": 6.0,
+            "predicted_resistance_N": 8452.043666327663,
+            "uncertainty_N": 331.7883541639618,
+            "acquisition_score": 8286.149489245683
+          },
+          {
+            "deadrise_deg": 8.0,
+            "predicted_resistance_N": 8395.03667261512,
+            "uncertainty_N": 169.13333608926524,
+            "acquisition_score": 8310.470004570489
+          },
+          {
+            "deadrise_deg": 4.0,
+            "predicted_resistance_N": 8557.663813025029,
+            "uncertainty_N": 446.3338548171758,
+            "acquisition_score": 8334.496885616441
+          },
+          {
+            "deadrise_deg": 2.0,
+            "predicted_resistance_N": 8665.889936022613,
+            "uncertainty_N": 514.5189356888644,
+            "acquisition_score": 8408.63046817818
+          },
+          {
+            "deadrise_deg": 0.0,
+            "predicted_resistance_N": 8756.380230363837,
+            "uncertainty_N": 550.6412108593646,
+            "acquisition_score": 8481.059624934154
+          },
+          {
+            "deadrise_deg": 12.0,
+            "predicted_resistance_N": 8690.688643224374,
+            "uncertainty_N": 64.80639741535117,
+            "acquisition_score": 8658.285444516698
+          },
+          {
+            "deadrise_deg": 18.0,
+            "predicted_resistance_N": 9525.7430115571,
+            "uncertainty_N": 141.95831385788787,
+            "acquisition_score": 9454.763854628156
+          }
+        ],
+        "gp_fitted": true,
+        "n_training_points": 3,
+        "warnings": []
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 7,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 4.0,
+        "speed_kn": 30.0
+      },
+      "reason": "Pure BO: T3 suggests 4.0\u00b0 (lowest acquisition score (UCB minimisation))",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-087",
+        "source": "ORCA3D",
+        "deadrise_deg": 6.0,
+        "speed_kn": 30.0,
+        "resistance_N": 7760.5,
+        "trim_deg": -2.399,
+        "heave_m": 0.312,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 8,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 18.0,
+        "speed_kn": 30.0
+      },
+      "reason": "Pure BO: T3 suggests 18.0\u00b0 (lowest acquisition score (UCB minimisation))",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t3_bo_assistant",
+        "suggestion": {
+          "deadrise_deg": 0.0,
+          "reason": "lowest acquisition score (UCB minimisation)"
+        },
+        "predictions": [
+          {
+            "deadrise_deg": 0.0,
+            "predicted_resistance_N": 6965.81472510126,
+            "uncertainty_N": 392.1282730083144,
+            "acquisition_score": 6769.750588597102
+          },
+          {
+            "deadrise_deg": 2.0,
+            "predicted_resistance_N": 7157.5481436766695,
+            "uncertainty_N": 226.11979662479706,
+            "acquisition_score": 7044.488245364271
+          },
+          {
+            "deadrise_deg": 4.0,
+            "predicted_resistance_N": 7426.937160422229,
+            "uncertainty_N": 89.29727815667496,
+            "acquisition_score": 7382.288521343891
+          },
+          {
+            "deadrise_deg": 8.0,
+            "predicted_resistance_N": 8122.351058626093,
+            "uncertainty_N": 25.430303180482174,
+            "acquisition_score": 8109.635907035851
+          },
+          {
+            "deadrise_deg": 12.0,
+            "predicted_resistance_N": 8748.528157127335,
+            "uncertainty_N": 18.75695983548076,
+            "acquisition_score": 8739.149677209594
+          },
+          {
+            "deadrise_deg": 18.0,
+            "predicted_resistance_N": 9691.271909436282,
+            "uncertainty_N": 65.48346654467909,
+            "acquisition_score": 9658.530176163942
+          }
+        ],
+        "gp_fitted": true,
+        "n_training_points": 4,
+        "warnings": []
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 9,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 2.0,
+        "speed_kn": 30.0
+      },
+      "reason": "Pure BO: T3 suggests 2.0\u00b0 (lowest acquisition score (UCB minimisation))",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-119",
+        "source": "ORCA3D",
+        "deadrise_deg": 0.0,
+        "speed_kn": 30.0,
+        "resistance_N": 14692.5,
+        "trim_deg": -4.745,
+        "heave_m": 0.347,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    }
+  ],
+  "fallback": false,
+  "idun_env_missing": false,
+  "success": true
+}

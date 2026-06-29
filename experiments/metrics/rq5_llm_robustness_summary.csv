@@ -1,0 +1,7 @@
+model_tag,model_id,temperature,prompt_mode,mean_total_calls,std_total_calls,mean_calls_to_best,std_calls_to_best,mean_best_resistance,std_best_resistance,fallback_rate,success_rate,mean_sequence_diversity,recommendation_changed_rate
+Qwen3.5-122B-A10B-FP8,Qwen/Qwen3.5-122B-A10B-FP8,0.1,relaxed,4.0,0.6325,2.0,0.6325,7497.8,0.0,0.0,1.0,0.4,0.0
+Qwen3.5-122B-A10B-FP8,Qwen/Qwen3.5-122B-A10B-FP8,0.1,strict,4.4,0.8,2.4,0.8,7497.8,0.0,0.0,1.0,0.44,0.0
+Qwen3.5-122B-A10B-FP8,Qwen/Qwen3.5-122B-A10B-FP8,0.6,relaxed,4.0,0.6325,2.0,0.6325,7497.8,0.0,0.0,1.0,0.4,0.0
+Qwen3.5-122B-A10B-FP8,Qwen/Qwen3.5-122B-A10B-FP8,0.6,strict,4.6,1.0198,2.6,1.0198,7497.8,0.0,0.0,1.0,0.46,0.0
+Qwen3.5-122B-A10B-FP8,Qwen/Qwen3.5-122B-A10B-FP8,1.0,relaxed,4.4,0.4899,2.0,0.6325,7497.8,0.0,0.0,1.0,0.44,0.0
+Qwen3.5-122B-A10B-FP8,Qwen/Qwen3.5-122B-A10B-FP8,1.0,strict,5.2,1.4697,3.2,1.4697,7497.8,0.0,0.0,1.0,0.52,0.0

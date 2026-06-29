@@ -1,0 +1,10 @@
+prior_setting,method,mean_total_calls,std_total_calls,mean_calls_to_best,std_calls_to_best,mean_best_resistance,std_best_resistance
+strong_prior,full,4.4,0.8,2.4,0.8,7497.8,0.0
+strong_prior,no-t3,3.4,0.4899,1.4,0.4899,7497.8,0.0
+strong_prior,pure-bo,7.8,2.7129,5.2,3.0594,7497.8,0.0
+weak_prior,full,4.8,0.7483,2.6,1.0198,7497.8,0.0
+weak_prior,no-t3,3.8,0.4,1.8,0.4,7497.8,0.0
+weak_prior,pure-bo,7.8,2.7129,5.2,3.0594,7497.8,0.0
+no_prior,full,5.8,1.833,3.6,2.0591,7497.8,0.0
+no_prior,no-t3,4.0,0.0,2.0,0.0,7497.8,0.0
+no_prior,pure-bo,7.8,2.7129,5.2,3.0594,7497.8,0.0

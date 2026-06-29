@@ -1,0 +1,318 @@
+{
+  "run_id": "weighted-memory_seed03",
+  "condition": "weighted-memory",
+  "seed": 3,
+  "status": "early_stop",
+  "total_steps": 9,
+  "oracle_calls": 5,
+  "fallback": false,
+  "idun_env_missing": false,
+  "hydrodynamic_assessment_final": {
+    "resistance_best_deadrise": 4.0,
+    "resistance_best_resistance": 7497.8,
+    "resistance_best_trim": -2.309,
+    "resistance_best_heave": 0.309,
+    "recommended_deadrise": 4.0,
+    "recommended_resistance": 7497.8,
+    "recommended_trim": -2.309,
+    "recommended_heave": 0.309,
+    "recommendation_changed": false,
+    "trim_threshold": 3.7895799831105736,
+    "heave_threshold": 0.33258766602304835,
+    "resistance_best_unacceptable": false
+  },
+  "hydro_evolution": [
+    {
+      "run_id": "weighted-memory_seed03",
+      "condition": "weighted-memory",
+      "seed": 3,
+      "oracle_call": 1,
+      "resistance_best_deadrise": 2.0,
+      "recommended_deadrise": 2.0,
+      "recommendation_changed": false,
+      "trim_threshold": 2.266,
+      "heave_threshold": 0.309,
+      "resistance_best_unacceptable": false
+    },
+    {
+      "run_id": "weighted-memory_seed03",
+      "condition": "weighted-memory",
+      "seed": 3,
+      "oracle_call": 2,
+      "resistance_best_deadrise": 4.0,
+      "recommended_deadrise": 4.0,
+      "recommendation_changed": false,
+      "trim_threshold": 2.309,
+      "heave_threshold": 0.309,
+      "resistance_best_unacceptable": false
+    },
+    {
+      "run_id": "weighted-memory_seed03",
+      "condition": "weighted-memory",
+      "seed": 3,
+      "oracle_call": 3,
+      "resistance_best_deadrise": 4.0,
+      "recommended_deadrise": 4.0,
+      "recommendation_changed": false,
+      "trim_threshold": 2.4068001883236665,
+      "heave_threshold": 0.31221895141649747,
+      "resistance_best_unacceptable": false
+    },
+    {
+      "run_id": "weighted-memory_seed03",
+      "condition": "weighted-memory",
+      "seed": 3,
+      "oracle_call": 4,
+      "resistance_best_deadrise": 4.0,
+      "recommended_deadrise": 4.0,
+      "recommendation_changed": false,
+      "trim_threshold": 3.9831780776685064,
+      "heave_threshold": 0.3354608896995124,
+      "resistance_best_unacceptable": false
+    },
+    {
+      "run_id": "weighted-memory_seed03",
+      "condition": "weighted-memory",
+      "seed": 3,
+      "oracle_call": 5,
+      "resistance_best_deadrise": 4.0,
+      "recommended_deadrise": 4.0,
+      "recommendation_changed": false,
+      "trim_threshold": 3.7895799831105736,
+      "heave_threshold": 0.33258766602304835,
+      "resistance_best_unacceptable": false
+    }
+  ],
+  "steps": [
+    {
+      "index": 0,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 2.0,
+        "speed_kn": 30.0
+      },
+      "reason": "T3 BO suggested 2.0\u00b0; T1 prior (same hull, sim=0.99, n=10): historically favourable in low-interior (2.0\u00b0\u20138.0\u00b0); literature prior disabled to avoid unrelated-data bias; top-3 weighted: [2.0\u00b0 (0.0023), 4.0\u00b0 (0.0460), 0.0\u00b0 (0.0494)]; weighted scoring selected 2.0\u00b0 (score=0.0023).",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-082",
+        "source": "ORCA3D",
+        "deadrise_deg": 2.0,
+        "speed_kn": 30.0,
+        "resistance_N": 7580.0,
+        "trim_deg": -2.266,
+        "heave_m": 0.309,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 1,
+      "tool_name": "t5_reflection",
+      "result_status": "ok",
+      "args": {
+        "action_taken": "Evaluated deadrise candidate."
+      },
+      "reason": "Reflect on newly acquired observation before continuing.",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t5_reflection",
+        "reflection": {
+          "iteration": 1,
+          "hypothesis": "Current evaluation is the best resistance observed so far.",
+          "trend": "insufficient history to determine trend",
+          "action_taken": "Evaluated deadrise candidate.",
+          "evidence": [
+            "latest: deadrise=2.0 deg resistance=7580 N",
+            "best: deadrise=2.0 deg resistance=7580 N",
+            "action: Evaluated deadrise candidate."
+          ]
+        },
+        "best": {
+          "deadrise_deg": 2.0,
+          "speed_kn": 30.0,
+          "resistance_N": 7580.0
+        }
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 2,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 4.0,
+        "speed_kn": 30.0
+      },
+      "reason": "T3 BO suggested 4.0\u00b0; T1 prior (same hull, sim=0.99, n=10): historically favourable in low-interior (2.0\u00b0\u20138.0\u00b0); literature prior disabled to avoid unrelated-data bias; top-3 weighted: [4.0\u00b0 (0.0016), 6.0\u00b0 (0.0693), 0.0\u00b0 (0.0939)]; weighted scoring selected 4.0\u00b0 (score=0.0016).",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-120",
+        "source": "ORCA3D",
+        "deadrise_deg": 4.0,
+        "speed_kn": 30.0,
+        "resistance_N": 7497.8,
+        "trim_deg": -2.309,
+        "heave_m": 0.309,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 3,
+      "tool_name": "t5_reflection",
+      "result_status": "ok",
+      "args": {
+        "action_taken": "Evaluated deadrise candidate."
+      },
+      "reason": "Reflect on newly acquired observation before continuing.",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t5_reflection",
+        "reflection": {
+          "iteration": 2,
+          "hypothesis": "Current evaluation is the best resistance observed so far.",
+          "trend": "resistance decreased compared with previous evaluation",
+          "action_taken": "Evaluated deadrise candidate.",
+          "evidence": [
+            "latest: deadrise=4.0 deg resistance=7498 N",
+            "best: deadrise=4.0 deg resistance=7498 N",
+            "action: Evaluated deadrise candidate."
+          ]
+        },
+        "best": {
+          "deadrise_deg": 4.0,
+          "speed_kn": 30.0,
+          "resistance_N": 7497.8
+        }
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 4,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 10.0,
+        "speed_kn": 30.0
+      },
+      "reason": "T3 BO suggested 10.0\u00b0; T1 prior (same hull, sim=0.99, n=10): historically favourable in low-interior (2.0\u00b0\u20138.0\u00b0); literature prior disabled to avoid unrelated-data bias; top-3 weighted: [10.0\u00b0 (0.2607), 8.0\u00b0 (0.2834), 6.0\u00b0 (0.3082)]; weighted scoring selected 10.0\u00b0 (score=0.2607).",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-092",
+        "source": "ORCA3D",
+        "deadrise_deg": 10.0,
+        "speed_kn": 30.0,
+        "resistance_N": 8458.4,
+        "trim_deg": -2.433,
+        "heave_m": 0.313,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 5,
+      "tool_name": "t5_reflection",
+      "result_status": "ok",
+      "args": {
+        "action_taken": "Evaluated deadrise candidate."
+      },
+      "reason": "Reflect on newly acquired observation before continuing.",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t5_reflection",
+        "reflection": {
+          "iteration": 3,
+          "hypothesis": "Current evaluation does not improve upon the best observed resistance.",
+          "trend": "resistance increased compared with previous evaluation",
+          "action_taken": "Evaluated deadrise candidate.",
+          "evidence": [
+            "latest: deadrise=10.0 deg resistance=8458 N",
+            "best: deadrise=4.0 deg resistance=7498 N",
+            "action: Evaluated deadrise candidate."
+          ]
+        },
+        "best": {
+          "deadrise_deg": 4.0,
+          "speed_kn": 30.0,
+          "resistance_N": 7497.8
+        }
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 6,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 0.0,
+        "speed_kn": 30.0
+      },
+      "reason": "T3 BO suggested 0.0\u00b0; T1 prior (same hull, sim=0.99, n=10): historically favourable in low-interior (2.0\u00b0\u20138.0\u00b0); literature prior disabled to avoid unrelated-data bias; top-3 weighted: [0.0\u00b0 (0.1351), 6.0\u00b0 (0.3693), 8.0\u00b0 (0.4865)]; weighted scoring selected 0.0\u00b0 (score=0.1351).",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-119",
+        "source": "ORCA3D",
+        "deadrise_deg": 0.0,
+        "speed_kn": 30.0,
+        "resistance_N": 14692.5,
+        "trim_deg": -4.745,
+        "heave_m": 0.347,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 7,
+      "tool_name": "t5_reflection",
+      "result_status": "ok",
+      "args": {
+        "action_taken": "Evaluated deadrise candidate."
+      },
+      "reason": "Reflect on newly acquired observation before continuing.",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t5_reflection",
+        "reflection": {
+          "iteration": 4,
+          "hypothesis": "Current evaluation does not improve upon the best observed resistance.",
+          "trend": "resistance increased compared with previous evaluation",
+          "action_taken": "Evaluated deadrise candidate.",
+          "evidence": [
+            "latest: deadrise=0.0 deg resistance=14692 N",
+            "best: deadrise=4.0 deg resistance=7498 N",
+            "action: Evaluated deadrise candidate."
+          ]
+        },
+        "best": {
+          "deadrise_deg": 4.0,
+          "speed_kn": 30.0,
+          "resistance_N": 7497.8
+        }
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 8,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 6.0,
+        "speed_kn": 30.0
+      },
+      "reason": "T3 BO suggested 6.0\u00b0; T1 prior (same hull, sim=0.99, n=10): historically favourable in low-interior (2.0\u00b0\u20138.0\u00b0); literature prior disabled to avoid unrelated-data bias; top-3 weighted: [6.0\u00b0 (0.1558), 8.0\u00b0 (0.2320), 12.0\u00b0 (0.3857)]; weighted scoring selected 6.0\u00b0 (score=0.1558).",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-087",
+        "source": "ORCA3D",
+        "deadrise_deg": 6.0,
+        "speed_kn": 30.0,
+        "resistance_N": 7760.5,
+        "trim_deg": -2.399,
+        "heave_m": 0.312,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    }
+  ]
+}

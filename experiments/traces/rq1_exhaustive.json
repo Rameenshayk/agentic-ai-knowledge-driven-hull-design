@@ -1,0 +1,293 @@
+{
+  "condition": "exhaustive",
+  "status": "complete",
+  "total_steps": 9,
+  "oracle_calls": 9,
+  "best_deadrise": 4.0,
+  "best_resistance": 10025.6,
+  "best_trim_deg": -0.776,
+  "best_heave_m": 0.325,
+  "stopping_reason": "all candidates evaluated",
+  "selected_sequence": [
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0,
+    18.0
+  ],
+  "hydrodynamic_assessment": {
+    "resistance_best_deadrise": 4.0,
+    "resistance_best_resistance": 10025.6,
+    "resistance_best_trim": -0.776,
+    "resistance_best_heave": 0.325,
+    "recommended_deadrise": 4.0,
+    "recommended_resistance": 10025.6,
+    "recommended_trim": -0.776,
+    "recommended_heave": 0.325,
+    "recommendation_changed": false,
+    "trim_threshold": 1.159868806550577,
+    "heave_threshold": 0.3507773260991305,
+    "resistance_best_unacceptable": false
+  },
+  "convergence_trace": [
+    {
+      "oracle_call": 1,
+      "deadrise_deg": 0.0,
+      "resistance": 20506.6,
+      "best_so_far": 20506.6
+    },
+    {
+      "oracle_call": 2,
+      "deadrise_deg": 2.0,
+      "resistance": 10116.0,
+      "best_so_far": 10116.0
+    },
+    {
+      "oracle_call": 3,
+      "deadrise_deg": 4.0,
+      "resistance": 10025.6,
+      "best_so_far": 10025.6
+    },
+    {
+      "oracle_call": 4,
+      "deadrise_deg": 6.0,
+      "resistance": 10783.9,
+      "best_so_far": 10025.6
+    },
+    {
+      "oracle_call": 5,
+      "deadrise_deg": 8.0,
+      "resistance": 11435.1,
+      "best_so_far": 10025.6
+    },
+    {
+      "oracle_call": 6,
+      "deadrise_deg": 10.0,
+      "resistance": 11701.2,
+      "best_so_far": 10025.6
+    },
+    {
+      "oracle_call": 7,
+      "deadrise_deg": 12.0,
+      "resistance": 12132.5,
+      "best_so_far": 10025.6
+    },
+    {
+      "oracle_call": 8,
+      "deadrise_deg": 14.0,
+      "resistance": 12429.2,
+      "best_so_far": 10025.6
+    },
+    {
+      "oracle_call": 9,
+      "deadrise_deg": 18.0,
+      "resistance": 12895.7,
+      "best_so_far": 10025.6
+    }
+  ],
+  "steps": [
+    {
+      "index": 0,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 0.0,
+        "speed_kn": 45.0
+      },
+      "reason": "exhaustive sweep",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "Steps",
+        "source": "ORCA3D",
+        "deadrise_deg": 0.0,
+        "speed_kn": 45.0,
+        "resistance_N": 20506.6,
+        "trim_deg": 0.181,
+        "heave_m": 0.322,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 1,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 2.0,
+        "speed_kn": 45.0
+      },
+      "reason": "exhaustive sweep",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "Strakes_2deg",
+        "source": "ORCA3D",
+        "deadrise_deg": 2.0,
+        "speed_kn": 45.0,
+        "resistance_N": 10116.0,
+        "trim_deg": -0.761,
+        "heave_m": 0.325,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 2,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 4.0,
+        "speed_kn": 45.0
+      },
+      "reason": "exhaustive sweep",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "Strakes_4deg",
+        "source": "ORCA3D",
+        "deadrise_deg": 4.0,
+        "speed_kn": 45.0,
+        "resistance_N": 10025.6,
+        "trim_deg": -0.776,
+        "heave_m": 0.325,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 3,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 6.0,
+        "speed_kn": 45.0
+      },
+      "reason": "exhaustive sweep",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "Strakes_6deg",
+        "source": "ORCA3D",
+        "deadrise_deg": 6.0,
+        "speed_kn": 45.0,
+        "resistance_N": 10783.9,
+        "trim_deg": -0.908,
+        "heave_m": 0.331,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 4,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 8.0,
+        "speed_kn": 45.0
+      },
+      "reason": "exhaustive sweep",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "Strakes_8deg",
+        "source": "ORCA3D",
+        "deadrise_deg": 8.0,
+        "speed_kn": 45.0,
+        "resistance_N": 11435.1,
+        "trim_deg": -0.964,
+        "heave_m": 0.334,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 5,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 10.0,
+        "speed_kn": 45.0
+      },
+      "reason": "exhaustive sweep",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "Strakes_10deg",
+        "source": "ORCA3D",
+        "deadrise_deg": 10.0,
+        "speed_kn": 45.0,
+        "resistance_N": 11701.2,
+        "trim_deg": -0.959,
+        "heave_m": 0.336,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 6,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 12.0,
+        "speed_kn": 45.0
+      },
+      "reason": "exhaustive sweep",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "Strakes_12deg",
+        "source": "ORCA3D",
+        "deadrise_deg": 12.0,
+        "speed_kn": 45.0,
+        "resistance_N": 12132.5,
+        "trim_deg": -1.01,
+        "heave_m": 0.342,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 7,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 14.0,
+        "speed_kn": 45.0
+      },
+      "reason": "exhaustive sweep",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "Strakes_14.3deg",
+        "source": "ORCA3D",
+        "deadrise_deg": 14.0,
+        "speed_kn": 45.0,
+        "resistance_N": 12429.2,
+        "trim_deg": -1.047,
+        "heave_m": 0.353,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 8,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 18.0,
+        "speed_kn": 45.0
+      },
+      "reason": "exhaustive sweep",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "Strakes_18deg",
+        "source": "ORCA3D",
+        "deadrise_deg": 18.0,
+        "speed_kn": 45.0,
+        "resistance_N": 12895.7,
+        "trim_deg": -1.274,
+        "heave_m": 0.366,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    }
+  ],
+  "fallback": false
+}

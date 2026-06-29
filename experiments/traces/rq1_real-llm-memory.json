@@ -1,0 +1,239 @@
+{
+  "condition": "real-llm-memory",
+  "status": "early_stop",
+  "total_steps": 7,
+  "oracle_calls": 4,
+  "best_deadrise": 4.0,
+  "best_resistance": 10025.6,
+  "best_trim_deg": -0.776,
+  "best_heave_m": 0.325,
+  "stopping_reason": "local-confidence stopping: best at 4.0\u00b0 is bracketed, no improvement for 2 consecutive evaluations, no T3-supported unevaluated candidates remain",
+  "selected_sequence": [
+    2.0,
+    4.0,
+    6.0,
+    0.0
+  ],
+  "hydrodynamic_assessment": {
+    "resistance_best_deadrise": 4.0,
+    "resistance_best_resistance": 10025.6,
+    "resistance_best_trim": -0.776,
+    "resistance_best_heave": 0.325,
+    "recommended_deadrise": 4.0,
+    "recommended_resistance": 10025.6,
+    "recommended_trim": -0.776,
+    "recommended_heave": 0.325,
+    "recommendation_changed": false,
+    "trim_threshold": 0.9369251236961482,
+    "heave_threshold": 0.32901917420765553,
+    "resistance_best_unacceptable": false
+  },
+  "convergence_trace": [
+    {
+      "oracle_call": 1,
+      "deadrise_deg": 2.0,
+      "resistance": 10116.0,
+      "best_so_far": 10116.0
+    },
+    {
+      "oracle_call": 2,
+      "deadrise_deg": 4.0,
+      "resistance": 10025.6,
+      "best_so_far": 10025.6
+    },
+    {
+      "oracle_call": 3,
+      "deadrise_deg": 6.0,
+      "resistance": 10783.9,
+      "best_so_far": 10025.6
+    },
+    {
+      "oracle_call": 4,
+      "deadrise_deg": 0.0,
+      "resistance": 20506.6,
+      "best_so_far": 10025.6
+    }
+  ],
+  "steps": [
+    {
+      "index": 0,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 2.0,
+        "speed_kn": 45.0
+      },
+      "reason": "LLM selected 2.0\u00b0: T1: cross-campaign prior (sim=0.95): favourable region low-interior (2.0\u00b0\u20138.0\u00b0), historical optimum 4.0\u00b0. T2: favours 2.0\u00b0 at 13846 N (lowest T2 estimate). T3: recommends 2.0\u00b0 [near-boundary]. Hydro: no data yet. Decision: 2.0\u00b0 \u2014 supported by 3 of 4 signals because T2 and T3 agree on this candidate, and T1 supports the low-angle region; as a near-boundary candidate, mild scepticism is applied but the convergence of physics and BO signals is sufficient to proceed.",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "Strakes_2deg",
+        "source": "ORCA3D",
+        "deadrise_deg": 2.0,
+        "speed_kn": 45.0,
+        "resistance_N": 10116.0,
+        "trim_deg": -0.761,
+        "heave_m": 0.325,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": "No episodic memory recorded yet."
+    },
+    {
+      "index": 1,
+      "tool_name": "t5_reflection",
+      "result_status": "ok",
+      "args": {
+        "action_taken": "Evaluated deadrise candidate."
+      },
+      "reason": "Reflect on newly acquired observation before continuing.",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t5_reflection",
+        "reflection": {
+          "iteration": 1,
+          "hypothesis": "Current evaluation is the best resistance observed so far.",
+          "trend": "insufficient history to determine trend",
+          "action_taken": "Evaluated deadrise candidate.",
+          "evidence": [
+            "latest: deadrise=2.0 deg resistance=10116 N",
+            "best: deadrise=2.0 deg resistance=10116 N",
+            "action: Evaluated deadrise candidate."
+          ]
+        },
+        "best": {
+          "deadrise_deg": 2.0,
+          "speed_kn": 45.0,
+          "resistance_N": 10116.0
+        }
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 2,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 4.0,
+        "speed_kn": 45.0
+      },
+      "reason": "LLM selected 4.0\u00b0: T1: cross-campaign prior (sim=0.95): favourable region low-interior (2.0\u00b0\u20138.0\u00b0), historical optimum 4.0\u00b0. T2: favours 4.0\u00b0 [interior] at 13954 N (lowest T2 estimate among interior candidates). T3: recommends 14.0\u00b0 [near-boundary]. Hydro: resistance-best (2.0\u00b0) is hydrodynamically acceptable (trim and heave within population norms). Decision: 4.0\u00b0 \u2014 supported by 2 signals because T1 and T2 both point to the low-interior region consistent with the current best observation at 2.0\u00b0, while T3 suggests distant exploration which is less urgent given strong corroboration for 4.0\u00b0.",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "Strakes_4deg",
+        "source": "ORCA3D",
+        "deadrise_deg": 4.0,
+        "speed_kn": 45.0,
+        "resistance_N": 10025.6,
+        "trim_deg": -0.776,
+        "heave_m": 0.325,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": "Recent observations (last 1):\n  [iter 1] \u03b2=2.0\u00b0, v=45.0 kn \u2192 R=10116 N (ok)\nRecent reflections (last 1):\n  [iter 1] hypothesis: Current evaluation is the best resistance observed so far. | trend: insufficient history to determine trend"
+    },
+    {
+      "index": 3,
+      "tool_name": "t5_reflection",
+      "result_status": "ok",
+      "args": {
+        "action_taken": "Evaluated deadrise candidate."
+      },
+      "reason": "Reflect on newly acquired observation before continuing.",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t5_reflection",
+        "reflection": {
+          "iteration": 2,
+          "hypothesis": "Current evaluation is the best resistance observed so far.",
+          "trend": "resistance decreased compared with previous evaluation",
+          "action_taken": "Evaluated deadrise candidate.",
+          "evidence": [
+            "latest: deadrise=4.0 deg resistance=10026 N",
+            "best: deadrise=4.0 deg resistance=10026 N",
+            "action: Evaluated deadrise candidate."
+          ]
+        },
+        "best": {
+          "deadrise_deg": 4.0,
+          "speed_kn": 45.0,
+          "resistance_N": 10025.6
+        }
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 4,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 6.0,
+        "speed_kn": 45.0
+      },
+      "reason": "LLM selected 6.0\u00b0: T1: cross-campaign prior (sim=0.95): favourable region low-interior (2.0\u00b0\u20138.0\u00b0), historical optimum 4.0\u00b0. T2: favours 6.0\u00b0 [interior] at 14084 N (lowest T2 estimate among interior candidates). T3: recommends 14.0\u00b0 [near-boundary]. Hydro: resistance-best (4.0\u00b0) is hydrodynamically acceptable (trim and heave within population norms). Decision: 6.0\u00b0 \u2014 supported by 3 signals because T1 and T2 agree on the low-interior region adjacent to the current best (4.0\u00b0), while T3 suggests a distant near-boundary exploration; proximity to the oracle best and strong T2 physics support for 6.0\u00b0 outweighs the exploratory T3 suggestion.",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "Strakes_6deg",
+        "source": "ORCA3D",
+        "deadrise_deg": 6.0,
+        "speed_kn": 45.0,
+        "resistance_N": 10783.9,
+        "trim_deg": -0.908,
+        "heave_m": 0.331,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": "Recent observations (last 2):\n  [iter 1] \u03b2=2.0\u00b0, v=45.0 kn \u2192 R=10116 N (ok)\n  [iter 2] \u03b2=4.0\u00b0, v=45.0 kn \u2192 R=10026 N (ok)\nRecent reflections (last 2):\n  [iter 1] hypothesis: Current evaluation is the best resistance observed so far. | trend: insufficient history to determine trend\n  [iter 2] hypothesis: Current evaluation is the best resistance observed so far. | trend: resistance decreased compared with previous evaluation"
+    },
+    {
+      "index": 5,
+      "tool_name": "t5_reflection",
+      "result_status": "ok",
+      "args": {
+        "action_taken": "Evaluated deadrise candidate."
+      },
+      "reason": "Reflect on newly acquired observation before continuing.",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t5_reflection",
+        "reflection": {
+          "iteration": 3,
+          "hypothesis": "Current evaluation does not improve upon the best observed resistance.",
+          "trend": "resistance increased compared with previous evaluation",
+          "action_taken": "Evaluated deadrise candidate.",
+          "evidence": [
+            "latest: deadrise=6.0 deg resistance=10784 N",
+            "best: deadrise=4.0 deg resistance=10026 N",
+            "action: Evaluated deadrise candidate."
+          ]
+        },
+        "best": {
+          "deadrise_deg": 4.0,
+          "speed_kn": 45.0,
+          "resistance_N": 10025.6
+        }
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 6,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 0.0,
+        "speed_kn": 45.0
+      },
+      "reason": "LLM selected 0.0\u00b0: T1: cross-campaign prior (sim=0.95): favourable region low-interior (2.0\u00b0\u20138.0\u00b0), historical optimum 4.0\u00b0. T2: favours 8.0\u00b0 [interior] at 14239 N. T3: recommends 0.0\u00b0 [HARD BOUNDARY]. Hydro: resistance-best (4.0\u00b0) is hydrodynamically acceptable (trim and heave within population norms). Decision: 0.0\u00b0 \u2014 supported by 2 signals because T3 recommends this hard boundary due to high GP uncertainty requiring exploration, and T1 provides directional evidence that low deadrise angles (historically 4.0\u00b0) are favorable, satisfying the requirement for at least two independent signals to agree on a hard boundary candidate.",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "Steps",
+        "source": "ORCA3D",
+        "deadrise_deg": 0.0,
+        "speed_kn": 45.0,
+        "resistance_N": 20506.6,
+        "trim_deg": 0.181,
+        "heave_m": 0.322,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": "Recent observations (last 3):\n  [iter 1] \u03b2=2.0\u00b0, v=45.0 kn \u2192 R=10116 N (ok)\n  [iter 2] \u03b2=4.0\u00b0, v=45.0 kn \u2192 R=10026 N (ok)\n  [iter 3] \u03b2=6.0\u00b0, v=45.0 kn \u2192 R=10784 N (ok)\nRecent reflections (last 3):\n  [iter 1] hypothesis: Current evaluation is the best resistance observed so far. | trend: insufficient history to determine trend\n  [iter 2] hypothesis: Current evaluation is the best resistance observed so far. | trend: resistance decreased compared with previous evaluation\n  [iter 3] hypothesis: Current evaluation does not improve upon the best observed resistance. | trend: resistance increased compared with previous evaluation"
+    }
+  ],
+  "fallback": false,
+  "idun_env_missing": false
+}

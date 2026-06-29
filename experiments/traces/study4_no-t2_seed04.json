@@ -1,0 +1,544 @@
+{
+  "ablation_name": "no-t2",
+  "label": "No T2 (no physics prior)",
+  "enabled_tools": {
+    "use_t1": true,
+    "use_t2": false,
+    "use_t3": true,
+    "use_t5": true
+  },
+  "seed": 4,
+  "status": "early_stop",
+  "total_steps": 11,
+  "oracle_calls": 6,
+  "best_deadrise": 4.0,
+  "best_resistance": 7497.8,
+  "stopping_reason": "local-confidence stopping: best at 4.0\u00b0 is bracketed, no improvement for 2 consecutive evaluations, no T3-supported unevaluated candidates remain",
+  "selected_sequence": [
+    10.0,
+    8.0,
+    6.0,
+    4.0,
+    2.0,
+    12.0
+  ],
+  "convergence_trace": [
+    {
+      "oracle_call": 1,
+      "deadrise_deg": 10.0,
+      "resistance": 8458.4,
+      "best_so_far": 8458.4
+    },
+    {
+      "oracle_call": 2,
+      "deadrise_deg": 8.0,
+      "resistance": 8123.5,
+      "best_so_far": 8123.5
+    },
+    {
+      "oracle_call": 3,
+      "deadrise_deg": 6.0,
+      "resistance": 7760.5,
+      "best_so_far": 7760.5
+    },
+    {
+      "oracle_call": 4,
+      "deadrise_deg": 4.0,
+      "resistance": 7497.8,
+      "best_so_far": 7497.8
+    },
+    {
+      "oracle_call": 5,
+      "deadrise_deg": 2.0,
+      "resistance": 7580.0,
+      "best_so_far": 7497.8
+    },
+    {
+      "oracle_call": 6,
+      "deadrise_deg": 12.0,
+      "resistance": 8834.1,
+      "best_so_far": 7497.8
+    }
+  ],
+  "steps": [
+    {
+      "index": 0,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 10.0,
+        "speed_kn": 30.0
+      },
+      "reason": "LLM selected 10.0\u00b0: T1: same-hull qualitative prior (sim=0.99): favourable region low-interior (2.0\u00b0\u20138.0\u00b0). T2: disabled (ablation \u2014 T2 signal not used in this run). T3: recommends 10.0\u00b0 [interior]. Decision: 10.0\u00b0 \u2014 supported by 1 of 3 signals because T3's interior recommendation is valid for exploration, and the favourable prior region (2.0\u00b0\u20138.0\u00b0) does not exclude 10.0\u00b0 outright. This choice balances exploitation (probing near the upper edge of the historically favourable range) with exploration (testing a higher interior angle to expand knowledge of the design space).",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t3_bo_assistant",
+        "suggestion": {
+          "deadrise_deg": 10.0,
+          "reason": "space-filling design point 1/3 (random interior coverage, seed=4)"
+        },
+        "predictions": [
+          {
+            "deadrise_deg": 18.0,
+            "predicted_resistance_N": 8285.868006303415,
+            "uncertainty_N": 1657.1736012606832,
+            "acquisition_score": 7457.281205673074
+          },
+          {
+            "deadrise_deg": 16.0,
+            "predicted_resistance_N": 8619.09620927804,
+            "uncertainty_N": 1723.819241855608,
+            "acquisition_score": 7757.186588350235
+          },
+          {
+            "deadrise_deg": 14.0,
+            "predicted_resistance_N": 8956.469053360826,
+            "uncertainty_N": 1791.2938106721654,
+            "acquisition_score": 8060.822148024744
+          },
+          {
+            "deadrise_deg": 12.0,
+            "predicted_resistance_N": 9297.84094208983,
+            "uncertainty_N": 1859.568188417966,
+            "acquisition_score": 8368.056847880847
+          },
+          {
+            "deadrise_deg": 10.0,
+            "predicted_resistance_N": 9643.09346427753,
+            "uncertainty_N": 1928.6186928555062,
+            "acquisition_score": 8678.784117849777
+          },
+          {
+            "deadrise_deg": 8.0,
+            "predicted_resistance_N": 9992.133133001877,
+            "uncertainty_N": 1998.4266266003754,
+            "acquisition_score": 8992.919819701689
+          },
+          {
+            "deadrise_deg": 6.0,
+            "predicted_resistance_N": 10344.889576261881,
+            "uncertainty_N": 2068.9779152523765,
+            "acquisition_score": 9310.400618635693
+          },
+          {
+            "deadrise_deg": 4.0,
+            "predicted_resistance_N": 10701.314124376535,
+            "uncertainty_N": 2140.262824875307,
+            "acquisition_score": 9631.182711938882
+          },
+          {
+            "deadrise_deg": 2.0,
+            "predicted_resistance_N": 11061.378752355953,
+            "uncertainty_N": 2212.275750471191,
+            "acquisition_score": 9955.240877120357
+          },
+          {
+            "deadrise_deg": 0.0,
+            "predicted_resistance_N": 11425.075346612663,
+            "uncertainty_N": 2285.015069322533,
+            "acquisition_score": 10282.567811951396
+          }
+        ],
+        "gp_fitted": false,
+        "n_training_points": 0,
+        "warnings": []
+      },
+      "episodic_memory_excerpt": "No episodic memory recorded yet."
+    },
+    {
+      "index": 1,
+      "tool_name": "t5_reflection",
+      "result_status": "ok",
+      "args": {
+        "action_taken": "Evaluated deadrise candidate."
+      },
+      "reason": "Reflect on newly acquired observation before continuing.",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-092",
+        "source": "ORCA3D",
+        "deadrise_deg": 10.0,
+        "speed_kn": 30.0,
+        "resistance_N": 8458.4,
+        "trim_deg": -2.433,
+        "heave_m": 0.313,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 2,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 8.0,
+        "speed_kn": 30.0
+      },
+      "reason": "LLM selected 8.0\u00b0: T1: same-hull qualitative prior (sim=0.99): favourable region low-interior (2.0\u00b0\u20138.0\u00b0). T2: disabled (ablation \u2014 T2 signal not used in this run). T3: recommends 16.0\u00b0 [near-boundary]. Decision: 8.0\u00b0 \u2014 supported by 1 of 2 available signals because it is the nearest unevaluated neighbour of the current best (10.0\u00b0) and lies within the historically favourable low-interior region (2.0\u00b0\u20138.0\u00b0), aligning with T1's qualitative prior. Exploration of 16.0\u00b0 is deferred due to lack of corroboration and its near-boundary status.",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t5_reflection",
+        "reflection": {
+          "iteration": 1,
+          "hypothesis": "Current evaluation is the best resistance observed so far.",
+          "trend": "insufficient history to determine trend",
+          "action_taken": "Evaluated deadrise candidate.",
+          "evidence": [
+            "latest: deadrise=10.0 deg resistance=8458 N",
+            "best: deadrise=10.0 deg resistance=8458 N",
+            "action: Evaluated deadrise candidate."
+          ]
+        },
+        "best": {
+          "deadrise_deg": 10.0,
+          "speed_kn": 30.0,
+          "resistance_N": 8458.4
+        }
+      },
+      "episodic_memory_excerpt": "Recent observations (last 1):\n  [iter 1] \u03b2=10.0\u00b0, v=30.0 kn \u2192 R=8458 N (ok)\nRecent reflections (last 1):\n  [iter 1] hypothesis: Current evaluation is the best resistance observed so far. | trend: insufficient history to determine trend"
+    },
+    {
+      "index": 3,
+      "tool_name": "t5_reflection",
+      "result_status": "ok",
+      "args": {
+        "action_taken": "Evaluated deadrise candidate."
+      },
+      "reason": "Reflect on newly acquired observation before continuing.",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t3_bo_assistant",
+        "suggestion": {
+          "deadrise_deg": 16.0,
+          "reason": "space-filling design point 2/3 (random interior coverage, seed=4)"
+        },
+        "predictions": [
+          {
+            "deadrise_deg": 18.0,
+            "predicted_resistance_N": 8285.868006303415,
+            "uncertainty_N": 1657.1736012606832,
+            "acquisition_score": 7457.281205673074
+          },
+          {
+            "deadrise_deg": 16.0,
+            "predicted_resistance_N": 8619.09620927804,
+            "uncertainty_N": 1723.819241855608,
+            "acquisition_score": 7757.186588350235
+          },
+          {
+            "deadrise_deg": 14.0,
+            "predicted_resistance_N": 8956.469053360826,
+            "uncertainty_N": 1791.2938106721654,
+            "acquisition_score": 8060.822148024744
+          },
+          {
+            "deadrise_deg": 12.0,
+            "predicted_resistance_N": 9297.84094208983,
+            "uncertainty_N": 1859.568188417966,
+            "acquisition_score": 8368.056847880847
+          },
+          {
+            "deadrise_deg": 8.0,
+            "predicted_resistance_N": 9992.133133001877,
+            "uncertainty_N": 1998.4266266003754,
+            "acquisition_score": 8992.919819701689
+          },
+          {
+            "deadrise_deg": 6.0,
+            "predicted_resistance_N": 10344.889576261881,
+            "uncertainty_N": 2068.9779152523765,
+            "acquisition_score": 9310.400618635693
+          },
+          {
+            "deadrise_deg": 4.0,
+            "predicted_resistance_N": 10701.314124376535,
+            "uncertainty_N": 2140.262824875307,
+            "acquisition_score": 9631.182711938882
+          },
+          {
+            "deadrise_deg": 2.0,
+            "predicted_resistance_N": 11061.378752355953,
+            "uncertainty_N": 2212.275750471191,
+            "acquisition_score": 9955.240877120357
+          },
+          {
+            "deadrise_deg": 0.0,
+            "predicted_resistance_N": 11425.075346612663,
+            "uncertainty_N": 2285.015069322533,
+            "acquisition_score": 10282.567811951396
+          }
+        ],
+        "gp_fitted": false,
+        "n_training_points": 1,
+        "warnings": []
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 4,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 6.0,
+        "speed_kn": 30.0
+      },
+      "reason": "LLM selected 6.0\u00b0: T1: same-hull qualitative prior (sim=0.99): favourable region low-interior (2.0\u00b0\u20138.0\u00b0).  T2: disabled (ablation \u2014 T2 signal not used in this run).  T3: recommends 16.0\u00b0 [near-boundary].  Decision: 6.0\u00b0 \u2014 supported by 1 of 3 signals because it is the nearest unevaluated neighbour of the current best oracle result (8.0\u00b0), falling within the historically favourable low-interior region (2.0\u00b0\u20138.0\u00b0) and prioritising exploitation near the observed minimum resistance.",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-121",
+        "source": "ORCA3D",
+        "deadrise_deg": 8.0,
+        "speed_kn": 30.0,
+        "resistance_N": 8123.5,
+        "trim_deg": -2.453,
+        "heave_m": 0.312,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": "Recent observations (last 2):\n  [iter 1] \u03b2=10.0\u00b0, v=30.0 kn \u2192 R=8458 N (ok)\n  [iter 2] \u03b2=8.0\u00b0, v=30.0 kn \u2192 R=8124 N (ok)\nRecent reflections (last 2):\n  [iter 1] hypothesis: Current evaluation is the best resistance observed so far. | trend: insufficient history to determine trend\n  [iter 2] hypothesis: Current evaluation is the best resistance observed so far. | trend: resistance decreased compared with previous evaluation"
+    },
+    {
+      "index": 5,
+      "tool_name": "t5_reflection",
+      "result_status": "ok",
+      "args": {
+        "action_taken": "Evaluated deadrise candidate."
+      },
+      "reason": "Reflect on newly acquired observation before continuing.",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t5_reflection",
+        "reflection": {
+          "iteration": 2,
+          "hypothesis": "Current evaluation is the best resistance observed so far.",
+          "trend": "resistance decreased compared with previous evaluation",
+          "action_taken": "Evaluated deadrise candidate.",
+          "evidence": [
+            "latest: deadrise=8.0 deg resistance=8124 N",
+            "best: deadrise=8.0 deg resistance=8124 N",
+            "action: Evaluated deadrise candidate."
+          ]
+        },
+        "best": {
+          "deadrise_deg": 8.0,
+          "speed_kn": 30.0,
+          "resistance_N": 8123.5
+        }
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 6,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 4.0,
+        "speed_kn": 30.0
+      },
+      "reason": "LLM selected 4.0\u00b0: T1: same-hull qualitative prior (sim=0.99): favourable region low-interior (2.0\u00b0\u20138.0\u00b0). T2: disabled (ablation \u2014 T2 signal not used in this run). T3: recommends 4.0\u00b0 [interior]. Decision: 4.0\u00b0 \u2014 supported by 2 of 3 signals because (1) the oracle data shows a clear improving trend from 10.0\u00b0 to 6.0\u00b0, suggesting further reduction in deadrise (toward 4.0\u00b0) is likely to yield lower resistance, and (2) T3's interior recommendation aligns with T1's favourable low-interior region. The nearest unevaluated neighbour of the current best (6.0\u00b0) is 4.0\u00b0, making this a justified exploitation choice.",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t3_bo_assistant",
+        "suggestion": {
+          "deadrise_deg": 16.0,
+          "reason": "space-filling design point 2/3 (random interior coverage, seed=4)"
+        },
+        "predictions": [
+          {
+            "deadrise_deg": 18.0,
+            "predicted_resistance_N": 8285.868006303415,
+            "uncertainty_N": 1657.1736012606832,
+            "acquisition_score": 7457.281205673074
+          },
+          {
+            "deadrise_deg": 16.0,
+            "predicted_resistance_N": 8619.09620927804,
+            "uncertainty_N": 1723.819241855608,
+            "acquisition_score": 7757.186588350235
+          },
+          {
+            "deadrise_deg": 14.0,
+            "predicted_resistance_N": 8956.469053360826,
+            "uncertainty_N": 1791.2938106721654,
+            "acquisition_score": 8060.822148024744
+          },
+          {
+            "deadrise_deg": 12.0,
+            "predicted_resistance_N": 9297.84094208983,
+            "uncertainty_N": 1859.568188417966,
+            "acquisition_score": 8368.056847880847
+          },
+          {
+            "deadrise_deg": 6.0,
+            "predicted_resistance_N": 10344.889576261881,
+            "uncertainty_N": 2068.9779152523765,
+            "acquisition_score": 9310.400618635693
+          },
+          {
+            "deadrise_deg": 4.0,
+            "predicted_resistance_N": 10701.314124376535,
+            "uncertainty_N": 2140.262824875307,
+            "acquisition_score": 9631.182711938882
+          },
+          {
+            "deadrise_deg": 2.0,
+            "predicted_resistance_N": 11061.378752355953,
+            "uncertainty_N": 2212.275750471191,
+            "acquisition_score": 9955.240877120357
+          },
+          {
+            "deadrise_deg": 0.0,
+            "predicted_resistance_N": 11425.075346612663,
+            "uncertainty_N": 2285.015069322533,
+            "acquisition_score": 10282.567811951396
+          }
+        ],
+        "gp_fitted": false,
+        "n_training_points": 2,
+        "warnings": []
+      },
+      "episodic_memory_excerpt": "Recent observations (last 3):\n  [iter 1] \u03b2=10.0\u00b0, v=30.0 kn \u2192 R=8458 N (ok)\n  [iter 2] \u03b2=8.0\u00b0, v=30.0 kn \u2192 R=8124 N (ok)\n  [iter 3] \u03b2=6.0\u00b0, v=30.0 kn \u2192 R=7760 N (ok)\nRecent reflections (last 3):\n  [iter 1] hypothesis: Current evaluation is the best resistance observed so far. | trend: insufficient history to determine trend\n  [iter 2] hypothesis: Current evaluation is the best resistance observed so far. | trend: resistance decreased compared with previous evaluation\n  [iter 3] hypothesis: Current evaluation is the best resistance observed so far. | trend: resistance decreased compared with previous evaluation"
+    },
+    {
+      "index": 7,
+      "tool_name": "t5_reflection",
+      "result_status": "ok",
+      "args": {
+        "action_taken": "Evaluated deadrise candidate."
+      },
+      "reason": "Reflect on newly acquired observation before continuing.",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-087",
+        "source": "ORCA3D",
+        "deadrise_deg": 6.0,
+        "speed_kn": 30.0,
+        "resistance_N": 7760.5,
+        "trim_deg": -2.399,
+        "heave_m": 0.312,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 8,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 2.0,
+        "speed_kn": 30.0
+      },
+      "reason": "LLM selected 2.0\u00b0: T1: same-hull qualitative prior (sim=0.99): favourable region low-interior (2.0\u00b0\u20138.0\u00b0).  T2: disabled (ablation \u2014 T2 signal not used in this run).  T3: recommends 0.0\u00b0 [HARD BOUNDARY].  Decision: 2.0\u00b0 \u2014 supported by 1 of 3 signals because it is the nearest unevaluated neighbour of the current best oracle result (4.0\u00b0), lies within the historically favourable region (T1), and avoids the high uncertainty of the hard boundary (0.0\u00b0) recommended by T3 without additional support.",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t5_reflection",
+        "reflection": {
+          "iteration": 3,
+          "hypothesis": "Current evaluation is the best resistance observed so far.",
+          "trend": "resistance decreased compared with previous evaluation",
+          "action_taken": "Evaluated deadrise candidate.",
+          "evidence": [
+            "latest: deadrise=6.0 deg resistance=7760 N",
+            "best: deadrise=6.0 deg resistance=7760 N",
+            "action: Evaluated deadrise candidate."
+          ]
+        },
+        "best": {
+          "deadrise_deg": 6.0,
+          "speed_kn": 30.0,
+          "resistance_N": 7760.5
+        }
+      },
+      "episodic_memory_excerpt": "Recent observations (last 3):\n  [iter 2] \u03b2=8.0\u00b0, v=30.0 kn \u2192 R=8124 N (ok)\n  [iter 3] \u03b2=6.0\u00b0, v=30.0 kn \u2192 R=7760 N (ok)\n  [iter 4] \u03b2=4.0\u00b0, v=30.0 kn \u2192 R=7498 N (ok)\nRecent reflections (last 3):\n  [iter 2] hypothesis: Current evaluation is the best resistance observed so far. | trend: resistance decreased compared with previous evaluation\n  [iter 3] hypothesis: Current evaluation is the best resistance observed so far. | trend: resistance decreased compared with previous evaluation\n  [iter 4] hypothesis: Current evaluation is the best resistance observed so far. | trend: resistance decreased compared with previous evaluation"
+    },
+    {
+      "index": 9,
+      "tool_name": "t5_reflection",
+      "result_status": "ok",
+      "args": {
+        "action_taken": "Evaluated deadrise candidate."
+      },
+      "reason": "Reflect on newly acquired observation before continuing.",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t3_bo_assistant",
+        "suggestion": {
+          "deadrise_deg": 4.0,
+          "reason": "lowest acquisition score (UCB minimisation)"
+        },
+        "predictions": [
+          {
+            "deadrise_deg": 4.0,
+            "predicted_resistance_N": 7652.763795856786,
+            "uncertainty_N": 174.38054302992614,
+            "acquisition_score": 7565.573524341823
+          },
+          {
+            "deadrise_deg": 2.0,
+            "predicted_resistance_N": 7736.0867757268825,
+            "uncertainty_N": 327.0368694004505,
+            "acquisition_score": 7572.568341026657
+          },
+          {
+            "deadrise_deg": 0.0,
+            "predicted_resistance_N": 7862.1662743067445,
+            "uncertainty_N": 408.5215948418982,
+            "acquisition_score": 7657.905476885795
+          },
+          {
+            "deadrise_deg": 18.0,
+            "predicted_resistance_N": 8246.417079863868,
+            "uncertainty_N": 442.4499098163119,
+            "acquisition_score": 8025.192124955712
+          },
+          {
+            "deadrise_deg": 16.0,
+            "predicted_resistance_N": 8338.918607847216,
+            "uncertainty_N": 408.52159484189815,
+            "acquisition_score": 8134.657810426266
+          },
+          {
+            "deadrise_deg": 14.0,
+            "predicted_resistance_N": 8455.340655565906,
+            "uncertainty_N": 327.03686940045037,
+            "acquisition_score": 8291.82222086568
+          },
+          {
+            "deadrise_deg": 12.0,
+            "predicted_resistance_N": 8539.645710906283,
+            "uncertainty_N": 174.38054302992614,
+            "acquisition_score": 8452.45543939132
+          }
+        ],
+        "gp_fitted": true,
+        "n_training_points": 3,
+        "warnings": []
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 10,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 12.0,
+        "speed_kn": 30.0
+      },
+      "reason": "LLM selected 12.0\u00b0: T1: same-hull qualitative prior (sim=0.99): favourable region low-interior (2.0\u00b0\u20138.0\u00b0). T2: disabled (ablation \u2014 T2 signal not used in this run). T3: recommends 0.0\u00b0 [HARD BOUNDARY]. Decision: 12.0\u00b0 \u2014 supported by 1 of 3 signals because it is the nearest unevaluated interior neighbour of the current best (4.0\u00b0), aligning with exploitation of the observed resistance trend. Oracle data shows resistance increases beyond 4.0\u00b0 (e.g., 6.0\u00b0\u201310.0\u00b0), so probing the adjacent higher interior angle (12.0\u00b0) is a logical next step to refine the optimum without prematurely committing to the hard boundary (0.0\u00b0), which lacks supporting evidence from T1 or oracle data.",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-120",
+        "source": "ORCA3D",
+        "deadrise_deg": 4.0,
+        "speed_kn": 30.0,
+        "resistance_N": 7497.8,
+        "trim_deg": -2.309,
+        "heave_m": 0.309,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": "Recent observations (last 3):\n  [iter 3] \u03b2=6.0\u00b0, v=30.0 kn \u2192 R=7760 N (ok)\n  [iter 4] \u03b2=4.0\u00b0, v=30.0 kn \u2192 R=7498 N (ok)\n  [iter 5] \u03b2=2.0\u00b0, v=30.0 kn \u2192 R=7580 N (ok)\nRecent reflections (last 3):\n  [iter 3] hypothesis: Current evaluation is the best resistance observed so far. | trend: resistance decreased compared with previous evaluation\n  [iter 4] hypothesis: Current evaluation is the best resistance observed so far. | trend: resistance decreased compared with previous evaluation\n  [iter 5] hypothesis: Current evaluation does not improve upon the best observed resistance. | trend: resistance increased compared with previous evaluation"
+    }
+  ],
+  "fallback": false,
+  "idun_env_missing": false,
+  "success": true
+}

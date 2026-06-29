@@ -1,0 +1,201 @@
+{
+  "variant": "no-t5",
+  "label": "No T5 (no reflection)",
+  "enabled_tools": {
+    "use_t1": true,
+    "use_t2": true,
+    "use_t3": true,
+    "use_t5": false
+  },
+  "seed": 4,
+  "status": "early_stop",
+  "total_steps": 6,
+  "oracle_calls": 6,
+  "best_deadrise": 4.0,
+  "best_resistance": 7497.8,
+  "best_trim_deg": -2.309,
+  "best_heave_m": 0.309,
+  "stopping_reason": "local-confidence stopping: best at 4.0\u00b0 is bracketed, no improvement for 2 consecutive evaluations, no T3-supported unevaluated candidates remain",
+  "selected_sequence": [
+    10.0,
+    8.0,
+    6.0,
+    4.0,
+    2.0,
+    0.0
+  ],
+  "convergence_trace": [
+    {
+      "oracle_call": 1,
+      "deadrise_deg": 10.0,
+      "resistance": 8458.4,
+      "best_so_far": 8458.4
+    },
+    {
+      "oracle_call": 2,
+      "deadrise_deg": 8.0,
+      "resistance": 8123.5,
+      "best_so_far": 8123.5
+    },
+    {
+      "oracle_call": 3,
+      "deadrise_deg": 6.0,
+      "resistance": 7760.5,
+      "best_so_far": 7760.5
+    },
+    {
+      "oracle_call": 4,
+      "deadrise_deg": 4.0,
+      "resistance": 7497.8,
+      "best_so_far": 7497.8
+    },
+    {
+      "oracle_call": 5,
+      "deadrise_deg": 2.0,
+      "resistance": 7580.0,
+      "best_so_far": 7497.8
+    },
+    {
+      "oracle_call": 6,
+      "deadrise_deg": 0.0,
+      "resistance": 14692.5,
+      "best_so_far": 7497.8
+    }
+  ],
+  "steps": [
+    {
+      "index": 0,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 10.0,
+        "speed_kn": 30.0
+      },
+      "reason": "LLM selected 10.0\u00b0: T1: same-hull qualitative prior (sim=0.99): favourable region low-interior (2.0\u00b0\u20138.0\u00b0). T2: favours 2.0\u00b0 at 8868 N. T3: recommends 10.0\u00b0 [interior]. Hydro: no data yet. Decision: 10.0\u00b0 \u2014 supported by 2 of 4 signals because T3 explicitly recommends this interior candidate for exploration and T2's lowest resistance at 2.0\u00b0 is likely an artifact of boundary-adjacent physics assumptions, making the interior T3 suggestion the most robust guide for cold-start exploration.",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-092",
+        "source": "ORCA3D",
+        "deadrise_deg": 10.0,
+        "speed_kn": 30.0,
+        "resistance_N": 8458.4,
+        "trim_deg": -2.433,
+        "heave_m": 0.313,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": "No episodic memory recorded yet."
+    },
+    {
+      "index": 1,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 8.0,
+        "speed_kn": 30.0
+      },
+      "reason": "LLM selected 8.0\u00b0: T1: same-hull qualitative prior (sim=0.99): favourable region low-interior (2.0\u00b0\u20138.0\u00b0) (2.0\u00b0\u20138.0\u00b0). T2: favours 2.0\u00b0 [interior] at 8868 N (lowest T2 estimate among interior candidates). T3: recommends 16.0\u00b0 [near-boundary]. Hydro: resistance-best (10.0\u00b0) is hydrodynamically acceptable (trim and heave within population norms). Decision: 8.0\u00b0 \u2014 supported by 2 signals because 8.0\u00b0 is the nearest unevaluated neighbour to the current best (10.0\u00b0) and falls within the T1 favourable region, balancing exploitation of the known good area with proximity to the oracle best, while T3's recommendation at 16.0\u00b0 is an exploratory outlier that requires further corroboration.",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-121",
+        "source": "ORCA3D",
+        "deadrise_deg": 8.0,
+        "speed_kn": 30.0,
+        "resistance_N": 8123.5,
+        "trim_deg": -2.453,
+        "heave_m": 0.312,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": "Recent observations (last 1):\n  [iter 1] \u03b2=10.0\u00b0, v=30.0 kn \u2192 R=8458 N (ok)"
+    },
+    {
+      "index": 2,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 6.0,
+        "speed_kn": 30.0
+      },
+      "reason": "LLM selected 6.0\u00b0: T1: same-hull qualitative prior (sim=0.99): favourable region low-interior (2.0\u00b0\u20138.0\u00b0) (2.0\u00b0\u20138.0\u00b0). T2: favours 2.0\u00b0 [interior] at 8868 N (lowest T2 estimate among interior candidates). T3: recommends 16.0\u00b0 [near-boundary]. Hydro: resistance-best (8.0\u00b0) is hydrodynamically acceptable (trim and heave within population norms). Decision: 6.0\u00b0 \u2014 supported by 2 of 4 signals because it is the nearest unevaluated interior neighbour to the current oracle-best (8.0\u00b0) within the T1 favourable region, balancing exploitation of the known low-resistance zone with proximity to the best observed data, whereas T2's top pick (2.0\u00b0) is further away and T3's pick (16.0\u00b0) is a near-boundary exploration with higher T2 resistance estimates.",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-087",
+        "source": "ORCA3D",
+        "deadrise_deg": 6.0,
+        "speed_kn": 30.0,
+        "resistance_N": 7760.5,
+        "trim_deg": -2.399,
+        "heave_m": 0.312,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": "Recent observations (last 2):\n  [iter 1] \u03b2=10.0\u00b0, v=30.0 kn \u2192 R=8458 N (ok)\n  [iter 2] \u03b2=8.0\u00b0, v=30.0 kn \u2192 R=8124 N (ok)"
+    },
+    {
+      "index": 3,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 4.0,
+        "speed_kn": 30.0
+      },
+      "reason": "LLM selected 4.0\u00b0: T1: same-hull qualitative prior (sim=0.99): favourable region low-interior (2.0\u00b0\u20138.0\u00b0). T2: favours 2.0\u00b0 at 8868 N (lowest T2 estimate among interior candidates). T3: recommends 4.0\u00b0 [interior]. Hydro: resistance-best (6.0\u00b0) is hydrodynamically acceptable (trim and heave within population norms). Decision: 4.0\u00b0 \u2014 supported by 3 of 4 signals because T3 recommends it as an interior candidate, T1 supports the low-interior region where 4.0\u00b0 lies, and it is the nearest unevaluated neighbour to the current oracle best (6.0\u00b0), while T2's preference for 2.0\u00b0 is less proximal to the observed trend.",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-120",
+        "source": "ORCA3D",
+        "deadrise_deg": 4.0,
+        "speed_kn": 30.0,
+        "resistance_N": 7497.8,
+        "trim_deg": -2.309,
+        "heave_m": 0.309,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": "Recent observations (last 3):\n  [iter 1] \u03b2=10.0\u00b0, v=30.0 kn \u2192 R=8458 N (ok)\n  [iter 2] \u03b2=8.0\u00b0, v=30.0 kn \u2192 R=8124 N (ok)\n  [iter 3] \u03b2=6.0\u00b0, v=30.0 kn \u2192 R=7760 N (ok)"
+    },
+    {
+      "index": 4,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 2.0,
+        "speed_kn": 30.0
+      },
+      "reason": "LLM selected 2.0\u00b0: T1: same-hull qualitative prior (sim=0.99): favourable region low-interior (2.0\u00b0\u20138.0\u00b0). T2: favours 2.0\u00b0 at 8868 N (lowest T2 estimate among interior candidates). T3: recommends 0.0\u00b0 [HARD BOUNDARY]. Hydro: resistance-best (4.0\u00b0) is hydrodynamically acceptable (trim and heave within population norms). Decision: 2.0\u00b0 \u2014 supported by 3 signals because T1 and T2 strongly agree on the low-interior region while T3's boundary recommendation requires a second signal which is absent, making 2.0\u00b0 the optimal near-boundary candidate for exploration towards the current best.",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-082",
+        "source": "ORCA3D",
+        "deadrise_deg": 2.0,
+        "speed_kn": 30.0,
+        "resistance_N": 7580.0,
+        "trim_deg": -2.266,
+        "heave_m": 0.309,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": "Recent observations (last 3):\n  [iter 2] \u03b2=8.0\u00b0, v=30.0 kn \u2192 R=8124 N (ok)\n  [iter 3] \u03b2=6.0\u00b0, v=30.0 kn \u2192 R=7760 N (ok)\n  [iter 4] \u03b2=4.0\u00b0, v=30.0 kn \u2192 R=7498 N (ok)"
+    },
+    {
+      "index": 5,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 0.0,
+        "speed_kn": 30.0
+      },
+      "reason": "LLM selected 0.0\u00b0: T1: same-hull qualitative prior (sim=0.99): favourable region low-interior (2.0\u00b0\u20138.0\u00b0) (2.0\u00b0\u20138.0\u00b0). T2: favours 12.0\u00b0 [interior] at 9707 N (lowest T2 estimate among interior candidates). T3: recommends 0.0\u00b0 [HARD BOUNDARY]. Hydro: resistance-best (4.0\u00b0) is hydrodynamically acceptable (trim and heave within population norms). Decision: 0.0\u00b0 \u2014 supported by 2 of 4 signals because T3 recommends this hard boundary due to high GP uncertainty at the extremes, and while T1 suggests low-interior angles and T2 favours 12.0\u00b0, the hard boundary requires explicit exploration to resolve uncertainty; selecting 0.0\u00b0 is a valid exploratory step to test the extreme where T2 is least reliable and T3 sees potential, rather than sticking to the known low-resistance region.",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-119",
+        "source": "ORCA3D",
+        "deadrise_deg": 0.0,
+        "speed_kn": 30.0,
+        "resistance_N": 14692.5,
+        "trim_deg": -4.745,
+        "heave_m": 0.347,
+        "tool_name": "t4_orca3d_oracle"
+      },
+      "episodic_memory_excerpt": "Recent observations (last 3):\n  [iter 3] \u03b2=6.0\u00b0, v=30.0 kn \u2192 R=7760 N (ok)\n  [iter 4] \u03b2=4.0\u00b0, v=30.0 kn \u2192 R=7498 N (ok)\n  [iter 5] \u03b2=2.0\u00b0, v=30.0 kn \u2192 R=7580 N (ok)"
+    }
+  ],
+  "fallback": false,
+  "idun_env_missing": false
+}

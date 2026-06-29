@@ -1,0 +1,297 @@
+{
+  "method": "exhaustive",
+  "label": "Reference exhaustive sweep",
+  "status": "complete",
+  "total_steps": 10,
+  "oracle_calls": 10,
+  "best_deadrise": 4.0,
+  "best_resistance": 7497.8,
+  "stopping_reason": "all candidates evaluated (exhaustive sweep)",
+  "selected_sequence": [
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0,
+    16.0,
+    18.0
+  ],
+  "convergence_trace": [
+    {
+      "oracle_call": 1,
+      "deadrise_deg": 0.0,
+      "resistance": 14692.5,
+      "best_so_far": 14692.5
+    },
+    {
+      "oracle_call": 2,
+      "deadrise_deg": 2.0,
+      "resistance": 7580.0,
+      "best_so_far": 7580.0
+    },
+    {
+      "oracle_call": 3,
+      "deadrise_deg": 4.0,
+      "resistance": 7497.8,
+      "best_so_far": 7497.8
+    },
+    {
+      "oracle_call": 4,
+      "deadrise_deg": 6.0,
+      "resistance": 7760.5,
+      "best_so_far": 7497.8
+    },
+    {
+      "oracle_call": 5,
+      "deadrise_deg": 8.0,
+      "resistance": 8123.5,
+      "best_so_far": 7497.8
+    },
+    {
+      "oracle_call": 6,
+      "deadrise_deg": 10.0,
+      "resistance": 8458.4,
+      "best_so_far": 7497.8
+    },
+    {
+      "oracle_call": 7,
+      "deadrise_deg": 12.0,
+      "resistance": 8834.1,
+      "best_so_far": 7497.8
+    },
+    {
+      "oracle_call": 8,
+      "deadrise_deg": 14.0,
+      "resistance": 9040.6,
+      "best_so_far": 7497.8
+    },
+    {
+      "oracle_call": 9,
+      "deadrise_deg": 16.0,
+      "resistance": 9369.9,
+      "best_so_far": 7497.8
+    },
+    {
+      "oracle_call": 10,
+      "deadrise_deg": 18.0,
+      "resistance": 9473.2,
+      "best_so_far": 7497.8
+    }
+  ],
+  "steps": [
+    {
+      "index": 0,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 0.0,
+        "speed_kn": 30.0
+      },
+      "reason": "exhaustive sweep",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-119",
+        "source": "ORCA3D",
+        "deadrise_deg": 0.0,
+        "speed_kn": 30.0,
+        "resistance_N": 14692.5,
+        "trim_deg": -4.745,
+        "heave_m": 0.347,
+        "tool_name": "t4_orca3d_oracle"
+      }
+    },
+    {
+      "index": 1,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 2.0,
+        "speed_kn": 30.0
+      },
+      "reason": "exhaustive sweep",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-082",
+        "source": "ORCA3D",
+        "deadrise_deg": 2.0,
+        "speed_kn": 30.0,
+        "resistance_N": 7580.0,
+        "trim_deg": -2.266,
+        "heave_m": 0.309,
+        "tool_name": "t4_orca3d_oracle"
+      }
+    },
+    {
+      "index": 2,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 4.0,
+        "speed_kn": 30.0
+      },
+      "reason": "exhaustive sweep",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-120",
+        "source": "ORCA3D",
+        "deadrise_deg": 4.0,
+        "speed_kn": 30.0,
+        "resistance_N": 7497.8,
+        "trim_deg": -2.309,
+        "heave_m": 0.309,
+        "tool_name": "t4_orca3d_oracle"
+      }
+    },
+    {
+      "index": 3,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 6.0,
+        "speed_kn": 30.0
+      },
+      "reason": "exhaustive sweep",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-087",
+        "source": "ORCA3D",
+        "deadrise_deg": 6.0,
+        "speed_kn": 30.0,
+        "resistance_N": 7760.5,
+        "trim_deg": -2.399,
+        "heave_m": 0.312,
+        "tool_name": "t4_orca3d_oracle"
+      }
+    },
+    {
+      "index": 4,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 8.0,
+        "speed_kn": 30.0
+      },
+      "reason": "exhaustive sweep",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-121",
+        "source": "ORCA3D",
+        "deadrise_deg": 8.0,
+        "speed_kn": 30.0,
+        "resistance_N": 8123.5,
+        "trim_deg": -2.453,
+        "heave_m": 0.312,
+        "tool_name": "t4_orca3d_oracle"
+      }
+    },
+    {
+      "index": 5,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 10.0,
+        "speed_kn": 30.0
+      },
+      "reason": "exhaustive sweep",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-092",
+        "source": "ORCA3D",
+        "deadrise_deg": 10.0,
+        "speed_kn": 30.0,
+        "resistance_N": 8458.4,
+        "trim_deg": -2.433,
+        "heave_m": 0.313,
+        "tool_name": "t4_orca3d_oracle"
+      }
+    },
+    {
+      "index": 6,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 12.0,
+        "speed_kn": 30.0
+      },
+      "reason": "exhaustive sweep",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-001",
+        "source": "ORCA3D",
+        "deadrise_deg": 12.0,
+        "speed_kn": 30.0,
+        "resistance_N": 8834.1,
+        "trim_deg": -2.457,
+        "heave_m": 0.315,
+        "tool_name": "t4_orca3d_oracle"
+      }
+    },
+    {
+      "index": 7,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 14.0,
+        "speed_kn": 30.0
+      },
+      "reason": "exhaustive sweep",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-008",
+        "source": "ORCA3D",
+        "deadrise_deg": 14.0,
+        "speed_kn": 30.0,
+        "resistance_N": 9040.6,
+        "trim_deg": -2.421,
+        "heave_m": 0.315,
+        "tool_name": "t4_orca3d_oracle"
+      }
+    },
+    {
+      "index": 8,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 16.0,
+        "speed_kn": 30.0
+      },
+      "reason": "exhaustive sweep",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-015",
+        "source": "ORCA3D",
+        "deadrise_deg": 16.0,
+        "speed_kn": 30.0,
+        "resistance_N": 9369.9,
+        "trim_deg": -2.473,
+        "heave_m": 0.32,
+        "tool_name": "t4_orca3d_oracle"
+      }
+    },
+    {
+      "index": 9,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 18.0,
+        "speed_kn": 30.0
+      },
+      "reason": "exhaustive sweep",
+      "result_payload": {
+        "status": "ok",
+        "case_id": "ORCA-022",
+        "source": "ORCA3D",
+        "deadrise_deg": 18.0,
+        "speed_kn": 30.0,
+        "resistance_N": 9473.2,
+        "trim_deg": -2.413,
+        "heave_m": 0.318,
+        "tool_name": "t4_orca3d_oracle"
+      }
+    }
+  ],
+  "fallback": false
+}

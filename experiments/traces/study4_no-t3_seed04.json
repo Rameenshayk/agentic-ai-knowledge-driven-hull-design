@@ -1,0 +1,200 @@
+{
+  "ablation_name": "no-t3",
+  "label": "No T3 (no BO assistant)",
+  "enabled_tools": {
+    "use_t1": true,
+    "use_t2": true,
+    "use_t3": false,
+    "use_t5": true
+  },
+  "seed": 4,
+  "status": "early_stop",
+  "total_steps": 5,
+  "oracle_calls": 3,
+  "best_deadrise": 4.0,
+  "best_resistance": 7497.8,
+  "stopping_reason": "local-confidence stopping: best at 4.0\u00b0 is bracketed, no improvement for 2 consecutive evaluations, no T3-supported unevaluated candidates remain",
+  "selected_sequence": [
+    4.0,
+    6.0,
+    2.0
+  ],
+  "convergence_trace": [
+    {
+      "oracle_call": 1,
+      "deadrise_deg": 4.0,
+      "resistance": 7497.8,
+      "best_so_far": 7497.8
+    },
+    {
+      "oracle_call": 2,
+      "deadrise_deg": 6.0,
+      "resistance": 7760.5,
+      "best_so_far": 7497.8
+    },
+    {
+      "oracle_call": 3,
+      "deadrise_deg": 2.0,
+      "resistance": 7580.0,
+      "best_so_far": 7497.8
+    }
+  ],
+  "steps": [
+    {
+      "index": 0,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 4.0,
+        "speed_kn": 30.0
+      },
+      "reason": "LLM selected 4.0\u00b0: T1: same-hull qualitative prior (sim=0.99): favourable region low-interior (2.0\u00b0\u20138.0\u00b0).  T2: favours 2.0\u00b0 [interior] at 8868 N (lowest T2 estimate among interior candidates).  T3: disabled (ablation \u2014 T3 signal not used in this run).  Decision: 4.0\u00b0 \u2014 supported by 2 of 2 available signals because it lies within the T1 favourable region (2.0\u00b0\u20138.0\u00b0) and is adjacent to the T2 top candidate (2.0\u00b0), balancing exploitation of the low-resistance estimate with exploration of the broader favourable interior range.",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t2_openplaning",
+        "resistance_N": 8740.412632652438,
+        "trim_deg": 2.644277823942707,
+        "speed_kn": 30.0,
+        "deadrise_deg": 0.0,
+        "lcg_m": 3.571,
+        "vcg_m": 0.708,
+        "loa_m": 11.9,
+        "beam_m": 3.4,
+        "lambda_ratio": 1.5356578779379662,
+        "L_K_m": 5.121479947813704,
+        "L_C_m": 5.116993622164465,
+        "LCP_m": 3.6286090559097075,
+        "wetted_bottom_area_m2": 17.405405068962885,
+        "thrust_N": 8740.412632652438,
+        "effective_power_kW": 134.89358509176753,
+        "warnings": []
+      },
+      "episodic_memory_excerpt": "No episodic memory recorded yet."
+    },
+    {
+      "index": 1,
+      "tool_name": "t5_reflection",
+      "result_status": "ok",
+      "args": {
+        "action_taken": "Evaluated deadrise candidate."
+      },
+      "reason": "Reflect on newly acquired observation before continuing.",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t2_openplaning",
+        "resistance_N": 8867.62364270154,
+        "trim_deg": 2.7514661380737753,
+        "speed_kn": 30.0,
+        "deadrise_deg": 2.0,
+        "lcg_m": 3.571,
+        "vcg_m": 0.708,
+        "loa_m": 11.9,
+        "beam_m": 3.4,
+        "lambda_ratio": 1.5345009680567419,
+        "L_K_m": 5.460086102435003,
+        "L_C_m": 4.770520480350841,
+        "LCP_m": 3.6262510159801256,
+        "wetted_bottom_area_m2": 17.40263240419318,
+        "thrust_N": 8867.62364270154,
+        "effective_power_kW": 136.85687331737853,
+        "warnings": []
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 2,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 6.0,
+        "speed_kn": 30.0
+      },
+      "reason": "LLM selected 6.0\u00b0: T1: same-hull qualitative prior (sim=0.99): favourable region low-interior (2.0\u00b0\u20138.0\u00b0). T2: favours 2.0\u00b0 [near-boundary] at 8868 N, but 6.0\u00b0 (interior) is the next lowest T2 estimate at 9162 N. T3: disabled (ablation \u2014 T3 signal not used in this run). Decision: 6.0\u00b0 \u2014 supported by 2 of 2 available signals because it is the nearest unevaluated interior neighbour of the current best (4.0\u00b0), lies within the T1 favourable region, and T2 estimates it as the second-lowest resistance among interior candidates.",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t2_openplaning",
+        "resistance_N": 9007.937421971643,
+        "trim_deg": 2.8638057998223783,
+        "speed_kn": 30.0,
+        "deadrise_deg": 4.0,
+        "lcg_m": 3.571,
+        "vcg_m": 0.708,
+        "loa_m": 11.9,
+        "beam_m": 3.4,
+        "lambda_ratio": 1.5334237770481889,
+        "L_K_m": 5.774581782038524,
+        "L_C_m": 4.44869990188916,
+        "LCP_m": 3.624054830945827,
+        "wetted_bottom_area_m2": 17.422018022953413,
+        "thrust_N": 9007.937421971643,
+        "effective_power_kW": 139.0223807732634,
+        "warnings": []
+      },
+      "episodic_memory_excerpt": "Recent observations (last 1):\n  [iter 1] \u03b2=4.0\u00b0, v=30.0 kn \u2192 R=7498 N (ok)\nRecent reflections (last 1):\n  [iter 1] hypothesis: Current evaluation is the best resistance observed so far. | trend: insufficient history to determine trend"
+    },
+    {
+      "index": 3,
+      "tool_name": "t5_reflection",
+      "result_status": "ok",
+      "args": {
+        "action_taken": "Evaluated deadrise candidate."
+      },
+      "reason": "Reflect on newly acquired observation before continuing.",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t2_openplaning",
+        "resistance_N": 9161.65130572939,
+        "trim_deg": 2.9815468005670334,
+        "speed_kn": 30.0,
+        "deadrise_deg": 6.0,
+        "lcg_m": 3.571,
+        "vcg_m": 0.708,
+        "loa_m": 11.9,
+        "beam_m": 3.4,
+        "lambda_ratio": 1.5324145449111475,
+        "L_K_m": 6.0667646881056,
+        "L_C_m": 4.149654217290202,
+        "LCP_m": 3.62199664984056,
+        "wetted_bottom_area_m2": 17.46357945467002,
+        "thrust_N": 9161.65130572939,
+        "effective_power_kW": 141.39469632973953,
+        "warnings": []
+      },
+      "episodic_memory_excerpt": ""
+    },
+    {
+      "index": 4,
+      "tool_name": "t4_orca3d_oracle",
+      "result_status": "ok",
+      "args": {
+        "deadrise_deg": 2.0,
+        "speed_kn": 30.0
+      },
+      "reason": "LLM selected 2.0\u00b0: T1: same-hull qualitative prior (sim=0.99): favourable region low-interior (2.0\u00b0\u20138.0\u00b0). T2: favours 2.0\u00b0 [near-boundary] at 8868 N (lowest T2 estimate among interior candidates). T3: disabled (ablation \u2014 T3 signal not used in this run). Decision: 2.0\u00b0 \u2014 supported by 2 of 2 available signals because (1) it is the nearest unevaluated neighbour of the current best oracle result (4.0\u00b0), (2) it falls within the T1 favourable region, and (3) T2 estimates it as the lowest resistance among remaining candidates. This balances exploitation (near current best) and exploration (testing a near-boundary candidate in the favourable region).",
+      "result_payload": {
+        "status": "ok",
+        "tool_name": "t2_openplaning",
+        "resistance_N": 9329.11584625634,
+        "trim_deg": 3.1049461992618337,
+        "speed_kn": 30.0,
+        "deadrise_deg": 8.0,
+        "lcg_m": 3.571,
+        "vcg_m": 0.708,
+        "loa_m": 11.9,
+        "beam_m": 3.4,
+        "lambda_ratio": 1.5314626010670744,
+        "L_K_m": 6.338323583265099,
+        "L_C_m": 3.871622103991006,
+        "LCP_m": 3.6200548112180786,
+        "wetted_bottom_area_m2": 17.5274839371449,
+        "thrust_N": 9329.11584625634,
+        "effective_power_kW": 143.9792301723449,
+        "warnings": []
+      },
+      "episodic_memory_excerpt": "Recent observations (last 2):\n  [iter 1] \u03b2=4.0\u00b0, v=30.0 kn \u2192 R=7498 N (ok)\n  [iter 2] \u03b2=6.0\u00b0, v=30.0 kn \u2192 R=7760 N (ok)\nRecent reflections (last 2):\n  [iter 1] hypothesis: Current evaluation is the best resistance observed so far. | trend: insufficient history to determine trend\n  [iter 2] hypothesis: Current evaluation does not improve upon the best observed resistance. | trend: resistance increased compared with previous evaluation"
+    }
+  ],
+  "fallback": false,
+  "idun_env_missing": false,
+  "success": true
+}

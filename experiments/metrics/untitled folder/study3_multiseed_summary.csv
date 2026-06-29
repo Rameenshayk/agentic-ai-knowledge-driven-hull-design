@@ -1,0 +1,4 @@
+method,mean_calls_to_best,std_calls_to_best,mean_total_calls,std_total_calls,mean_best_resistance,std_best_resistance
+pure-bo,5.2,3.0594,7.8,2.7129,7497.8,0.0
+weighted,3.4,2.4166,5.8,2.1354,7497.8,0.0
+real-llm,2.0,0.6325,4.0,0.6325,7497.8,0.0

@@ -1,0 +1,6 @@
+variant,label,mean_total_calls,std_total_calls,mean_calls_to_best,std_calls_to_best,mean_best_resistance,std_best_resistance
+full,Full (T1+T2+T3+T5),4.6,1.0198,2.6,1.0198,7497.8,0.0
+no-t1,No T1 (no retrieval),5.6,1.6248,3.4,1.8547,7497.8,0.0
+no-t2,No T2 (no physics),6.0,1.4142,3.6,1.8547,7497.8,0.0
+no-t3,No T3 (no BO),3.0,0.0,1.0,0.0,7497.8,0.0
+no-t5,No T5 (no reflection),4.8,1.1662,2.8,1.1662,7497.8,0.0
