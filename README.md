@@ -206,5 +206,3 @@ IDUN_MODEL=Qwen3-32B
 IDUN_API_KEY=your-api-key-here
 ```
 
-Never commit `.env` — it is gitignored.
-
